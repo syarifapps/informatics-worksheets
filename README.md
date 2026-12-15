@@ -1,2 +1,5 @@
-# informatics-worksheets
-Interactive self-study worksheets for Informatics Learning Hub.
+# Informatics Learning Hub — Worksheets
+
+Interactive self-study worksheets for Informatika UII.
+
+[Learning Hub](https://informatics-learning-hub.vercel.app/)
